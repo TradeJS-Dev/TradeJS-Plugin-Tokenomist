@@ -1,0 +1,9 @@
+# TradeJS-Plugin-Tokenomist
+
+This repository owns the Tokenomist data provider, symbol mappings and unlock projections.
+
+- Keep HTTP access inside collection through the host's `CollectorIO`. Importing the package and replaying archived data must work offline.
+- Version changes to mapping, parsing and projection semantics. The first release is observation-only. Keep trading decisions and order handling in the host.
+- Keep TradeJS packages in `peerDependencies` and `devDependencies` with matching ranges. Use public package exports.
+- Use Node.js 24 and Yarn 4. Run `yarn checks` before committing. For host changes also run the PostgreSQL integration test as described in the README.
+- Use the shared workflows from TradeJS-Workflows for CI and npm releases. Keep secrets and generated files out of Git.
